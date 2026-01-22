@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# Default is "World"
+# Default is World
+# Author: Jim Weirich
 name=${1:-"World"}
-echo "Hello, $name"#!/bin/bash
 
-echo "Hello, $1"
+echo "Hello, $name"
